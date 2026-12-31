@@ -4,7 +4,7 @@ Swainiti's default mode keeps your code **100% on your machine** using **Ollama*
 
 ## Automatic RAM-Aware Model Selection
 
-The local setup scripts live in [`local/scripts/`](https://github.com/GSSwain/swainiti/tree/main/local/scripts) inside the cloned `swainiti` repository ([`setup_local_llm.sh`](https://github.com/GSSwain/swainiti/blob/main/local/scripts/setup_local_llm.sh) on macOS/Linux, [`setup_local_llm.ps1`](https://github.com/GSSwain/swainiti/blob/main/local/scripts/setup_local_llm.ps1) on Windows). Run them from the repository root: they inspect your host RAM, reserve OS headroom (default 10 GB), enable `OLLAMA_FLASH_ATTENTION=1` and `OLLAMA_KV_CACHE_TYPE=q8_0`, and write your configuration to `~/.maca/local_model.env`.
+The local setup scripts live in [`local/scripts/`](https://github.com/GSSwain/swainiti/tree/main/local/scripts) inside the cloned `swainiti` repository ([`setup_local_llm.sh`](https://github.com/GSSwain/swainiti/blob/main/local/scripts/setup_local_llm.sh) on macOS/Linux, [`setup_local_llm.ps1`](https://github.com/GSSwain/swainiti/blob/main/local/scripts/setup_local_llm.ps1) on Windows). Run them from the repository root: they inspect your host RAM, reserve OS headroom (default 10 GB), enable `OLLAMA_FLASH_ATTENTION=1` and `OLLAMA_KV_CACHE_TYPE=q8_0`, and write your configuration to `~/.swainiti/local_model.env`.
 
 ### Default Gemma 4 `Q4_K_M` Tiers
 
@@ -51,8 +51,8 @@ You can switch between **Gemma 4** ([`setup_gemma.sh`](https://github.com/GSSwai
 ```
 
 ```sh [Python Selector (Any OS)]
-uv run python -m maca.local_model_selector --family phi --write-config
-uv run python -m maca.local_model_selector --probe-installed --write-config
+uv run python -m swainiti.local_model_selector --family phi --write-config
+uv run python -m swainiti.local_model_selector --probe-installed --write-config
 ```
 
 :::
@@ -60,15 +60,15 @@ uv run python -m maca.local_model_selector --probe-installed --write-config
 ## Selecting a Local Model at Runtime
 
 ```sh
-uv run maca --model local "refactor parser.py"
-uv run maca --model gemma "add docstrings to utils.py"
-uv run maca --model qwen4:35b-a3b "implement a custom tokenizer"
-uv run maca --model phi "write unit tests for billing"
+uv run swainiti --model local "refactor parser.py"
+uv run swainiti --model gemma "add docstrings to utils.py"
+uv run swainiti --model qwen4:35b-a3b "implement a custom tokenizer"
+uv run swainiti --model phi "write unit tests for billing"
 ```
 
 ## Adaptive Thinking & Timeouts
 
-- `MACA_ADAPTIVE_THINKING="true"` enables per-call Ollama thinking (`false`/`low`/`medium`/`high`).
+- `SWAINITI_ADAPTIVE_THINKING="true"` enables per-call Ollama thinking (`false`/`low`/`medium`/`high`).
 - `OLLAMA_THINK=""` overrides thinking globally (`false|true|low|medium|high`).
 - `OLLAMA_TIMEOUT_SECONDS` and `OLLAMA_TIMEOUT_NO_THINK` control inference timeouts for slower hardware.
 

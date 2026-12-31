@@ -68,7 +68,7 @@ export default defineConfig({
     },
 
     footer: {
-      message: 'Built for private, ethical, local-first software development. (Formerly MACA)',
+      message: 'Built for private, ethical, local-first software development.',
       copyright: 'Copyright © 2026 GSSwain · Swainiti',
     },
   },

@@ -1,7 +1,7 @@
 # About & Motivation
 
 ::: warning Active Alpha Stage
-**Swainiti is currently in active ALPHA development.** Expect breaking changes, evolving CLI flags, and unfinished features while the project transitions from MACA to Swainiti.
+**Swainiti is currently in active ALPHA development.** Expect breaking changes, evolving CLI flags, and unfinished features.
 :::
 
 ## Why Swainiti?
@@ -23,10 +23,6 @@ Most AI coding assistants default to sending your entire repository context to c
 3. **Ethical & transparent engineering:** Every task produces inspectable workspace artifacts (`plan.md`, `spec.md`, `test_report.md`, `research_trace.json`) and passes through a mandatory QA compile/build/test gate before changes are promoted to your repository.
 4. **Optional cloud escalation:** When you *choose* to tackle a complex architectural problem with frontier cloud models (**Google Gemini** or **Anthropic Claude**), you bring your own API key and opt in explicitly.
 
-## From MACA to Swainiti
+## Source Repository
 
-Swainiti began as **MACA (Multi-Agent Coding Assistant)** and is now hosted at [GSSwain/swainiti](https://github.com/GSSwain/swainiti). As the project matured from an experiment into a full local-first coding assistant, it was renamed to **Swainiti** (`Sw` + **AI** + `niti`) to reflect its mission and identity.
-
-::: info CLI Command Note
-During the transition from MACA to Swainiti, the CLI binary and environment variables in the codebase still use `maca` (e.g., `uv run maca`, `~/.maca/`, `MACA_*`). These documentation pages note both where helpful so everything works out of the box today.
-:::
+Swainiti is open-source and hosted at [GSSwain/swainiti](https://github.com/GSSwain/swainiti).

@@ -56,8 +56,5 @@ Local Gemma 4 tiers require at least **6 GB** of system RAM (8 GB+ recommended).
 ### Is Swainiti really free and private?
 **Yes.** When using local models (`--model local`, `gemma`, `qwen`, `phi`), all prompts, repository context, and generated code stay on your machine via Ollama—no API keys or subscriptions required.
 
-### Why does the CLI say `maca` instead of `swainiti`?
-Swainiti is the new name for **MACA (Multi-Agent Coding Assistant)**. While the codebase is transitioning, the CLI entrypoint remains `uv run maca` and local settings live in `~/.maca/`.
-
 ### How does Swainiti handle existing (brownfield) repositories?
 `TechDiscoveryAgent` and `CodebaseExplorerAgent` perform **static, read-only** inspection inside your allowed workspace directory—never executing untrusted repository scripts during discovery—and preserve your pinned dependency versions instead of forcing newer defaults.

@@ -51,11 +51,11 @@ export GEMINI_TIMEOUT_SECONDS="120"
 export CLAUDE_MODEL="claude-opus-5-5"
 export CLAUDE_TIMEOUT_SECONDS="120"
 
-export MACA_CONTEXT_TOKEN_BUDGET="16384"
-export MACA_GEMINI_CONTEXT_WINDOW="50000"
-export MACA_CLAUDE_CONTEXT_WINDOW="50000"
-export MACA_CONTEXT_OUTPUT_RESERVE_RATIO="0.30"
-export MACA_LLM_TEMPERATURE="0.1"
+export SWAINITI_CONTEXT_TOKEN_BUDGET="16384"
+export SWAINITI_GEMINI_CONTEXT_WINDOW="50000"
+export SWAINITI_CLAUDE_CONTEXT_WINDOW="50000"
+export SWAINITI_CONTEXT_OUTPUT_RESERVE_RATIO="0.30"
+export SWAINITI_LLM_TEMPERATURE="0.1"
 ```
 
 ```sh [Linux]
@@ -65,11 +65,11 @@ export GEMINI_TIMEOUT_SECONDS="120"
 export CLAUDE_MODEL="claude-opus-5-5"
 export CLAUDE_TIMEOUT_SECONDS="120"
 
-export MACA_CONTEXT_TOKEN_BUDGET="16384"
-export MACA_GEMINI_CONTEXT_WINDOW="50000"
-export MACA_CLAUDE_CONTEXT_WINDOW="50000"
-export MACA_CONTEXT_OUTPUT_RESERVE_RATIO="0.30"
-export MACA_LLM_TEMPERATURE="0.1"
+export SWAINITI_CONTEXT_TOKEN_BUDGET="16384"
+export SWAINITI_GEMINI_CONTEXT_WINDOW="50000"
+export SWAINITI_CLAUDE_CONTEXT_WINDOW="50000"
+export SWAINITI_CONTEXT_OUTPUT_RESERVE_RATIO="0.30"
+export SWAINITI_LLM_TEMPERATURE="0.1"
 ```
 
 ```powershell [Windows (PowerShell)]
@@ -79,11 +79,11 @@ $env:GEMINI_TIMEOUT_SECONDS="120"
 $env:CLAUDE_MODEL="claude-opus-5-5"
 $env:CLAUDE_TIMEOUT_SECONDS="120"
 
-$env:MACA_CONTEXT_TOKEN_BUDGET="16384"
-$env:MACA_GEMINI_CONTEXT_WINDOW="50000"
-$env:MACA_CLAUDE_CONTEXT_WINDOW="50000"
-$env:MACA_CONTEXT_OUTPUT_RESERVE_RATIO="0.30"
-$env:MACA_LLM_TEMPERATURE="0.1"
+$env:SWAINITI_CONTEXT_TOKEN_BUDGET="16384"
+$env:SWAINITI_GEMINI_CONTEXT_WINDOW="50000"
+$env:SWAINITI_CLAUDE_CONTEXT_WINDOW="50000"
+$env:SWAINITI_CONTEXT_OUTPUT_RESERVE_RATIO="0.30"
+$env:SWAINITI_LLM_TEMPERATURE="0.1"
 ```
 
 :::
@@ -92,6 +92,6 @@ $env:MACA_LLM_TEMPERATURE="0.1"
 
 Swainiti includes a **ResearcherAgent** that fetches official documentation from allowlisted registries/docs (PyPI, npm, Maven, `endoflife.date`, etc.) when detected project versions post-date a model's training cutoff:
 
-- `MACA_RESEARCHER_MODE="auto"` (`auto` | `always` | `off`) — mandatory on local LLMs in `auto` mode.
-- `MACA_KNOWLEDGE_DIR="$HOME/.maca/knowledge"` — 24-hour local knowledge cache.
-- `MACA_RESEARCHER_GOOGLE_SEARCH_ENABLED="true"` — optional Google Programmable Search / Gemini grounding (`GOOGLE_SEARCH_API_KEY`, `GOOGLE_SEARCH_CX`).
+- `SWAINITI_RESEARCHER_MODE="auto"` (`auto` | `always` | `off`) — mandatory on local LLMs in `auto` mode.
+- `SWAINITI_KNOWLEDGE_DIR="$HOME/.swainiti/knowledge"` — 24-hour local knowledge cache.
+- `SWAINITI_RESEARCHER_GOOGLE_SEARCH_ENABLED="true"` — optional Google Programmable Search / Gemini grounding (`GOOGLE_SEARCH_API_KEY`, `GOOGLE_SEARCH_CX`).

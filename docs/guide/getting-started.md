@@ -6,10 +6,6 @@
 
 Get Swainiti running locally on **Linux**, **macOS**, or **Windows** in a few minutes—100% private and free with local LLMs.
 
-::: tip Note on Naming (MACA → Swainiti)
-The repository (`GSSwain/swainiti`, formerly `multi-agent-coding-assistant`) has been renamed to **Swainiti**. Current CLI commands still use `uv run maca`, and configuration lives under `~/.maca/`.
-:::
-
 ## Prerequisites
 
 | Prerequisite | Requirement | Notes |
@@ -67,7 +63,7 @@ From the root of the cloned `swainiti` repository, run the platform install scri
 
 ```sh [Manual (Any OS)]
 uv sync --locked
-uv run maca --help
+uv run swainiti --help
 ```
 
 :::
@@ -77,13 +73,13 @@ uv run maca --help
 Start the interactive REPL inside any repository:
 
 ```sh
-uv run maca
+uv run swainiti
 ```
 
 Or run a single task directly from the command line:
 
 ```sh
-uv run maca --model local "write unit tests for the user service"
+uv run swainiti --model local "write unit tests for the user service"
 ```
 
 ## Next Steps

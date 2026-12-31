@@ -32,7 +32,7 @@ features:
     details: Dedicated Clarifier, Tech Discovery, Researcher, Planner, Spec, Coder, Completion Verifier, QA Engineer, and Reviewer agents work together with human-in-the-loop approval gates.
   - icon: 🧪
     title: Mandatory QA & Staging Gate
-    details: Every change is built, tested, and verified in isolated staging (.maca/<task>/staging/) with real test reports before Reviewer approval and atomic workspace promotion.
+    details: Every change is built, tested, and verified in isolated staging (.swainiti/<task>/staging/) with real test reports before Reviewer approval and atomic workspace promotion.
   - icon: 🔎
     title: Brownfield & Stack Aware
     details: Discovers existing languages, frameworks, and pinned versions statically without running repo scripts, and injects version-accurate official docs when needed.
@@ -80,13 +80,13 @@ cd swainiti
 ./local/scripts/install.sh
 
 # 4. Start the interactive REPL (100% local & private)
-uv run maca
+uv run swainiti
 
 # 5. Or run a single task directly
-uv run maca --model local "add unit tests for the auth module"
+uv run swainiti --model local "add unit tests for the auth module"
 
 # 6. Resume any previous session
-uv run maca continue
+uv run swainiti continue
 ```
 
 ```sh [Linux]
@@ -101,13 +101,13 @@ cd swainiti
 ./local/scripts/install.sh
 
 # 4. Start the interactive REPL (100% local & private)
-uv run maca
+uv run swainiti
 
 # 5. Or run a single task directly
-uv run maca --model local "add unit tests for the auth module"
+uv run swainiti --model local "add unit tests for the auth module"
 
 # 6. Resume any previous session
-uv run maca continue
+uv run swainiti continue
 ```
 
 ```powershell [Windows (PowerShell)]
@@ -123,13 +123,13 @@ cd swainiti
 .\local\scripts\install.ps1
 
 # 4. Start the interactive REPL (100% local & private)
-uv run maca
+uv run swainiti
 
 # 5. Or run a single task directly
-uv run maca --model local "add unit tests for the auth module"
+uv run swainiti --model local "add unit tests for the auth module"
 
 # 6. Resume any previous session
-uv run maca continue
+uv run swainiti continue
 ```
 
 :::

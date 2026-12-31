@@ -1,6 +1,6 @@
 # Swainiti Documentation (`swainiti-docs`)
 
-> **Status: Active Alpha** — Swainiti (formerly MACA) is currently in active alpha development. Expect breaking changes and evolving features.
+> **Status: Active Alpha** — Swainiti is currently in active alpha development. Expect breaking changes and evolving features.
 
 User documentation and product website for **Swainiti** (`Sw` + **AI** + `niti`), a private, free, local-first AI coding assistant powered by local LLMs.
 
