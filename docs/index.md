@@ -70,16 +70,18 @@ features:
       <span class="sw-dot" style="background:#22c55e"></span>
       <span>Terminal — Local-first setup (Linux / macOS / Windows)</span>
     </div>
-    <pre><code># 1. Clone the repository
+    <pre><code># 1. Prerequisite: install uv (see Getting Started for Windows PowerShell)
+curl -LsSf https://astral.sh/uv/install.sh | sh
+# 2. Clone the repository
 git clone https://github.com/GSSwain/swainiti.git
 cd swainiti
-# 2. Install dependencies &amp; auto-configure local Ollama + Gemma 4 for your RAM
+# 3. Install dependencies &amp; auto-configure local Ollama + Gemma 4 for your RAM
 ./local/scripts/install.sh
-# 3. Start the interactive REPL (100% local &amp; private)
+# 4. Start the interactive REPL (100% local &amp; private)
 uv run maca
-# 4. Or run a single task directly
+# 5. Or run a single task directly
 uv run maca --model local "add unit tests for the auth module"
-# 5. Resume any previous session
+# 6. Resume any previous session
 uv run maca continue</code></pre>
   </div>
 </div>
