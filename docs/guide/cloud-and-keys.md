@@ -1,0 +1,56 @@
+# Optional Cloud Routing & API Keys
+
+Swainiti runs **100% locally** when you use `--model local` (or `gemma`, `qwen`, `phi`). Cloud models are **strictly optional**—useful if you want to escalate `MEDIUM` or `COMPLEX` tasks to **Google Gemini** or **Anthropic Claude**.
+
+## Complexity-Based Routing
+
+| Task Complexity | Default Route | Fallback Chain |
+| :--- | :--- | :--- |
+| **Simple** | Local **Gemma 4** (Ollama) | — |
+| **Medium** | Google **Gemini** (`gemini-4-hydrogen`) | Claude → Local Gemma |
+| **Complex / Very Complex** | Anthropic **Claude** (`claude-opus-5-5`) | Gemini (`gemini-4-neon`) → Local Gemma |
+
+Even inside `MEDIUM` or `COMPLEX` specs, Swainiti's **Per-Subtask DAG** keeps individual `SIMPLE` sub-tasks local on Ollama so you don't spend cloud tokens on routine steps.
+
+## Setting API Keys
+
+### Environment Variables
+
+```sh
+# Optional: only needed if you want cloud routing
+export GEMINI_API_KEY="your-gemini-api-key"
+export CLAUDE_API_KEY="your-claude-api-key"
+```
+
+On Windows PowerShell:
+
+```powershell
+$env:GEMINI_API_KEY="your-gemini-api-key"
+$env:CLAUDE_API_KEY="your-claude-api-key"
+```
+
+For OS keyring / Credential Manager / Keychain setup, see [docs/keys_setup.md](https://github.com/GSSwain/multi-agent-coding-assistant/blob/main/docs/keys_setup.md) in the main repository.
+
+## Optional Runtime & Context Overrides
+
+```sh
+export GEMINI_MODEL="gemini-4-hydrogen"
+export GEMINI_COMPLEX_MODEL="gemini-4-neon"
+export GEMINI_TIMEOUT_SECONDS="120"
+export CLAUDE_MODEL="claude-opus-5-5"
+export CLAUDE_TIMEOUT_SECONDS="120"
+
+export MACA_CONTEXT_TOKEN_BUDGET="16384"
+export MACA_GEMINI_CONTEXT_WINDOW="50000"
+export MACA_CLAUDE_CONTEXT_WINDOW="50000"
+export MACA_CONTEXT_OUTPUT_RESERVE_RATIO="0.30"
+export MACA_LLM_TEMPERATURE="0.1"
+```
+
+## Official Docs Research & Cutoff Awareness
+
+Swainiti includes a **ResearcherAgent** that fetches official documentation from allowlisted registries/docs (PyPI, npm, Maven, `endoflife.date`, etc.) when detected project versions post-date a model's training cutoff:
+
+- `MACA_RESEARCHER_MODE="auto"` (`auto` | `always` | `off`) — mandatory on local LLMs in `auto` mode.
+- `MACA_KNOWLEDGE_DIR="$HOME/.maca/knowledge"` — 24-hour local knowledge cache.
+- `MACA_RESEARCHER_GOOGLE_SEARCH_ENABLED="true"` — optional Google Programmable Search / Gemini grounding (`GOOGLE_SEARCH_API_KEY`, `GOOGLE_SEARCH_CX`).

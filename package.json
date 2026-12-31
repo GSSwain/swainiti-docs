@@ -1,0 +1,25 @@
+{
+  "name": "swainiti-docs",
+  "version": "1.0.0",
+  "description": "User documentation and website for Swainiti — private, local-first AI coding assistant.",
+  "scripts": {
+    "docs:dev": "vitepress dev docs",
+    "docs:build": "vitepress build docs",
+    "docs:preview": "vitepress preview docs"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/GSSwain/swainiti-docs.git"
+  },
+  "keywords": [
+    "swainiti",
+    "ai-coding-assistant",
+    "local-llm",
+    "ollama",
+    "privacy"
+  ],
+  "license": "MIT",
+  "devDependencies": {
+    "vitepress": "^1.6.4"
+  }
+}

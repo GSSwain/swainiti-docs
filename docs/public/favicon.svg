@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 36 36" fill="none" role="img" aria-label="Swainiti icon">
+  <defs>
+    <linearGradient id="swainiti-grad" x1="0" y1="0" x2="36" y2="36" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#4F46E5"/>
+      <stop offset="100%" stop-color="#06B6D4"/>
+    </linearGradient>
+  </defs>
+  <rect x="2" y="2" width="32" height="32" rx="8" fill="url(#swainiti-grad)"/>
+  <path d="M18 8L26 12.5V19.5C26 24.2 22.5 27.6 18 29C13.5 27.6 10 24.2 10 19.5V12.5L18 8Z" stroke="white" stroke-width="1.8" stroke-linejoin="round" fill="none" opacity="0.95"/>
+  <path d="M14.5 19.5L17 14L19.5 19.5M15.3 18H18.7M21.5 14V19.5" stroke="white" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

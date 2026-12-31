@@ -1,0 +1,79 @@
+# Getting Started
+
+Get Swainiti running locally on **Linux**, **macOS**, or **Windows** in a few minutes—100% private and free with local LLMs.
+
+::: tip Note on Naming (MACA → Swainiti)
+The repository (`GSSwain/multi-agent-coding-assistant`) is in the process of being renamed to **Swainiti**. Current CLI commands use `uv run maca`, and configuration lives under `~/.maca/`.
+:::
+
+## Prerequisites
+
+| Prerequisite | Requirement | Notes |
+| :--- | :--- | :--- |
+| **[`uv`](https://docs.astral.sh/uv/)** | **Required** | Manages `.venv` and `uv.lock`. |
+| **Python** | **3.11+** | Installable via `uv python install 3.11`. |
+| **Git** | **Required** | Repository cloning and `pre-commit` hooks. |
+| **Ollama** | Recommended (local LLMs) | Auto-configured by `install.sh` / `setup_local_llm.sh`. |
+| **Cloud API Keys** | Optional | `GEMINI_API_KEY` / `CLAUDE_API_KEY` only if you want cloud escalation. |
+
+## 1. Install `uv`
+
+::: code-group
+
+```sh [macOS / Linux]
+curl -LsSf https://astral.sh/uv/install.sh | sh
+# or: brew install uv
+```
+
+```powershell [Windows (PowerShell)]
+powershell -ExecutionPolicy ByPass -c "irm https://astral.sh/uv/install.ps1 | iex"
+# or: winget install --id=astral-sh.uv -e
+```
+
+:::
+
+## 2. Clone & Install Swainiti
+
+```sh
+git clone https://github.com/GSSwain/multi-agent-coding-assistant.git
+cd multi-agent-coding-assistant
+```
+
+Run the platform install script to provision `.venv`, install `pre-commit`, and auto-configure Ollama + Gemma 4 based on your system RAM:
+
+::: code-group
+
+```sh [macOS / Linux]
+./local/scripts/install.sh
+```
+
+```powershell [Windows (PowerShell)]
+.\local\scripts\install.ps1
+```
+
+```sh [Manual (Any OS)]
+uv sync --locked
+uv run maca --help
+```
+
+:::
+
+## 3. Run Your First Task
+
+Start the interactive REPL inside any repository:
+
+```sh
+uv run maca
+```
+
+Or run a single task directly from the command line:
+
+```sh
+uv run maca --model local "write unit tests for the user service"
+```
+
+## Next Steps
+
+- Configure [Local LLMs](/guide/local-models) to pick Gemma, Qwen, or Phi tiers for your RAM.
+- Learn [CLI Workflows & Features](/guide/workflows) to approve specs, resume sessions, or interrupt and refine mid-task.
+- Optionally set up [Cloud Routing & API Keys](/guide/cloud-and-keys).
