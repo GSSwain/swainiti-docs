@@ -24,14 +24,20 @@ The repository (`GSSwain/swainiti`, formerly `multi-agent-coding-assistant`) has
 
 ::: code-group
 
-```sh [macOS / Linux]
+```sh [macOS]
 curl -LsSf https://astral.sh/uv/install.sh | sh
-# or: brew install uv
+# or using Homebrew:
+brew install uv
+```
+
+```sh [Linux]
+curl -LsSf https://astral.sh/uv/install.sh | sh
 ```
 
 ```powershell [Windows (PowerShell)]
 powershell -ExecutionPolicy ByPass -c "irm https://astral.sh/uv/install.ps1 | iex"
-# or: winget install --id=astral-sh.uv -e
+# or using winget:
+winget install --id=astral-sh.uv -e
 ```
 
 :::
@@ -47,7 +53,11 @@ From the root of the cloned `swainiti` repository, run the platform install scri
 
 ::: code-group
 
-```sh [macOS / Linux]
+```sh [macOS]
+./local/scripts/install.sh
+```
+
+```sh [Linux]
 ./local/scripts/install.sh
 ```
 

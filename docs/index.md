@@ -63,28 +63,76 @@ features:
 
 <div class="sw-section">
   <span class="sw-eyebrow">Quickstart</span>
-  <div class="sw-terminal">
-    <div class="sw-terminal-bar">
-      <span class="sw-dot" style="background:#ef4444"></span>
-      <span class="sw-dot" style="background:#f59e0b"></span>
-      <span class="sw-dot" style="background:#22c55e"></span>
-      <span>Terminal — Local-first setup (Linux / macOS / Windows)</span>
-    </div>
-    <pre><code># 1. Prerequisite: install uv (see Getting Started for Windows PowerShell)
+</div>
+
+::: code-group
+
+```sh [macOS]
+# 1. Prerequisite: install uv
 curl -LsSf https://astral.sh/uv/install.sh | sh
+# (or: brew install uv)
+
 # 2. Clone the repository
 git clone https://github.com/GSSwain/swainiti.git
 cd swainiti
-# 3. Install dependencies &amp; auto-configure local Ollama + Gemma 4 for your RAM
+
+# 3. Install dependencies & auto-configure local Ollama + Gemma 4 for your RAM
 ./local/scripts/install.sh
-# 4. Start the interactive REPL (100% local &amp; private)
+
+# 4. Start the interactive REPL (100% local & private)
 uv run maca
+
 # 5. Or run a single task directly
 uv run maca --model local "add unit tests for the auth module"
+
 # 6. Resume any previous session
-uv run maca continue</code></pre>
-  </div>
-</div>
+uv run maca continue
+```
+
+```sh [Linux]
+# 1. Prerequisite: install uv
+curl -LsSf https://astral.sh/uv/install.sh | sh
+
+# 2. Clone the repository
+git clone https://github.com/GSSwain/swainiti.git
+cd swainiti
+
+# 3. Install dependencies & auto-configure local Ollama + Gemma 4 for your RAM
+./local/scripts/install.sh
+
+# 4. Start the interactive REPL (100% local & private)
+uv run maca
+
+# 5. Or run a single task directly
+uv run maca --model local "add unit tests for the auth module"
+
+# 6. Resume any previous session
+uv run maca continue
+```
+
+```powershell [Windows (PowerShell)]
+# 1. Prerequisite: install uv
+powershell -ExecutionPolicy ByPass -c "irm https://astral.sh/uv/install.ps1 | iex"
+# (or: winget install --id=astral-sh.uv -e)
+
+# 2. Clone the repository
+git clone https://github.com/GSSwain/swainiti.git
+cd swainiti
+
+# 3. Install dependencies & auto-configure local Ollama + Gemma 4 for your RAM
+.\local\scripts\install.ps1
+
+# 4. Start the interactive REPL (100% local & private)
+uv run maca
+
+# 5. Or run a single task directly
+uv run maca --model local "add unit tests for the auth module"
+
+# 6. Resume any previous session
+uv run maca continue
+```
+
+:::
 
 <div class="sw-section" style="padding-bottom: 3rem;">
   <span class="sw-eyebrow">Standard AI Coding Assistant Capabilities</span>

@@ -23,7 +23,16 @@ You can switch between **Gemma 4** ([`setup_gemma.sh`](https://github.com/GSSwai
 
 ::: code-group
 
-```sh [macOS / Linux]
+```sh [macOS]
+./local/scripts/setup_gemma.sh
+./local/scripts/setup_qwen.sh
+./local/scripts/setup_phi.sh
+
+# Or customize headroom:
+./local/scripts/setup_local_llm.sh --family qwen --headroom-gb 12
+```
+
+```sh [Linux]
 ./local/scripts/setup_gemma.sh
 ./local/scripts/setup_qwen.sh
 ./local/scripts/setup_phi.sh
@@ -41,7 +50,7 @@ You can switch between **Gemma 4** ([`setup_gemma.sh`](https://github.com/GSSwai
 .\local\scripts\setup_local_llm.ps1 -Family phi -HeadroomGb 12
 ```
 
-```sh [Python Selector]
+```sh [Python Selector (Any OS)]
 uv run python -m maca.local_model_selector --family phi --write-config
 uv run python -m maca.local_model_selector --probe-installed --write-config
 ```
