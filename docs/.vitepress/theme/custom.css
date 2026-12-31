@@ -108,22 +108,15 @@
 
 .sw-wordmark-big {
   display: inline-flex;
-  align-items: center;
-  font-size: 2.35rem;
+  align-items: baseline;
+  font-size: 2.5rem;
   font-weight: 800;
   letter-spacing: -0.03em;
   line-height: 1;
 }
 
 .sw-wordmark-ai {
-  display: inline-block;
-  margin: 0 0.1rem;
-  padding: 0.15rem 0.48rem;
-  border-radius: 10px;
-  background: var(--sw-gradient);
-  color: #ffffff;
-  font-size: 2.1rem;
-  letter-spacing: 0.03em;
+  color: light-dark(#059669, #34d399);
 }
 
 .sw-wordmark-sub {
