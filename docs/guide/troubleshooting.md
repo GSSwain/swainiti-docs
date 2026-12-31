@@ -3,7 +3,7 @@
 ## Common Issues
 
 ### Ollama is not running or model not found
-Run the local LLM setup script for your OS to verify Ollama health, configure flash attention/KV cache, and pull the right model for your RAM:
+From the root of your cloned `swainiti` repository, run the local LLM setup script in [`local/scripts/`](https://github.com/GSSwain/swainiti/tree/main/local/scripts) ([`setup_local_llm.sh`](https://github.com/GSSwain/swainiti/blob/main/local/scripts/setup_local_llm.sh) or [`setup_local_llm.ps1`](https://github.com/GSSwain/swainiti/blob/main/local/scripts/setup_local_llm.ps1)) to verify Ollama health, configure flash attention/KV cache, and pull the right model for your RAM:
 
 ```sh
 # macOS / Linux

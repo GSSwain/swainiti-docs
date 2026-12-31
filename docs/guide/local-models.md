@@ -4,7 +4,7 @@ Swainiti's default mode keeps your code **100% on your machine** using **Ollama*
 
 ## Automatic RAM-Aware Model Selection
 
-The local setup scripts (`./local/scripts/setup_local_llm.sh` on macOS/Linux, `.\local\scripts\setup_local_llm.ps1` on Windows) inspect your host RAM, reserve OS headroom (default 10 GB), enable `OLLAMA_FLASH_ATTENTION=1` and `OLLAMA_KV_CACHE_TYPE=q8_0`, and write your configuration to `~/.maca/local_model.env`.
+The local setup scripts live in [`local/scripts/`](https://github.com/GSSwain/swainiti/tree/main/local/scripts) inside the cloned `swainiti` repository ([`setup_local_llm.sh`](https://github.com/GSSwain/swainiti/blob/main/local/scripts/setup_local_llm.sh) on macOS/Linux, [`setup_local_llm.ps1`](https://github.com/GSSwain/swainiti/blob/main/local/scripts/setup_local_llm.ps1) on Windows). Run them from the repository root: they inspect your host RAM, reserve OS headroom (default 10 GB), enable `OLLAMA_FLASH_ATTENTION=1` and `OLLAMA_KV_CACHE_TYPE=q8_0`, and write your configuration to `~/.maca/local_model.env`.
 
 ### Default Gemma 4 `Q4_K_M` Tiers
 
@@ -19,7 +19,7 @@ The local setup scripts (`./local/scripts/setup_local_llm.sh` on macOS/Linux, `.
 
 ## Supported Open-Weight Families
 
-You can switch between **Gemma 4**, **Qwen** (`qwen4:35b-a3b`, `qwen3.8`, `qwen3.6`, `qwen3.5`, `qwen3-coder`), and **Microsoft Phi** (`phi4-reasoning`, `phi4`, `phi4-mini`):
+You can switch between **Gemma 4** ([`setup_gemma.sh`](https://github.com/GSSwain/swainiti/blob/main/local/scripts/setup_gemma.sh) / [`.ps1`](https://github.com/GSSwain/swainiti/blob/main/local/scripts/setup_gemma.ps1)), **Qwen** (`qwen4:35b-a3b`, `qwen3.8`, `qwen3.6`, `qwen3.5`, `qwen3-coder` — [`setup_qwen.sh`](https://github.com/GSSwain/swainiti/blob/main/local/scripts/setup_qwen.sh) / [`.ps1`](https://github.com/GSSwain/swainiti/blob/main/local/scripts/setup_qwen.ps1)), and **Microsoft Phi** (`phi4-reasoning`, `phi4`, `phi4-mini` — [`setup_phi.sh`](https://github.com/GSSwain/swainiti/blob/main/local/scripts/setup_phi.sh) / [`.ps1`](https://github.com/GSSwain/swainiti/blob/main/local/scripts/setup_phi.ps1)) from the [`local/scripts/`](https://github.com/GSSwain/swainiti/tree/main/local/scripts) directory:
 
 ::: code-group
 

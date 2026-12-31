@@ -17,7 +17,7 @@ The repository (`GSSwain/swainiti`, formerly `multi-agent-coding-assistant`) has
 | **[`uv`](https://docs.astral.sh/uv/)** | **Required** | Manages `.venv` and `uv.lock`. |
 | **Python** | **3.11+** | Installable via `uv python install 3.11`. |
 | **Git** | **Required** | Repository cloning and `pre-commit` hooks. |
-| **Ollama** | Recommended (local LLMs) | Auto-configured by `install.sh` / `setup_local_llm.sh`. |
+| **Ollama** | Recommended (local LLMs) | Auto-configured by [`local/scripts/install.sh`](https://github.com/GSSwain/swainiti/blob/main/local/scripts/install.sh) / [`setup_local_llm.sh`](https://github.com/GSSwain/swainiti/blob/main/local/scripts/setup_local_llm.sh). |
 | **Cloud API Keys** | Optional | `GEMINI_API_KEY` / `CLAUDE_API_KEY` only if you want cloud escalation. |
 
 ## 1. Install `uv`
@@ -43,7 +43,7 @@ git clone https://github.com/GSSwain/swainiti.git
 cd swainiti
 ```
 
-Run the platform install script to provision `.venv`, install `pre-commit`, and auto-configure Ollama + Gemma 4 based on your system RAM:
+From the root of the cloned `swainiti` repository, run the platform install script in [`local/scripts/`](https://github.com/GSSwain/swainiti/tree/main/local/scripts) ([`install.sh`](https://github.com/GSSwain/swainiti/blob/main/local/scripts/install.sh) on macOS/Linux or [`install.ps1`](https://github.com/GSSwain/swainiti/blob/main/local/scripts/install.ps1) on Windows) to provision `.venv`, install `pre-commit`, and auto-configure Ollama + Gemma 4 based on your system RAM:
 
 ::: code-group
 
