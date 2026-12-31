@@ -45,13 +45,13 @@ features:
   <div class="sw-banner">
     <div>
       <span class="sw-eyebrow">About &amp; Motivation</span>
-      <h2>Swain + niti = Sanity</h2>
-      <p><strong>Swainiti</strong> (pronounced like <em>Sanity</em>) combines <strong>Swain</strong> (the author's family name) with <strong>niti</strong> (ethics, morals, and integrity).</p>
+      <h2>Sw + AI + niti = Sanity</h2>
+      <p><strong>Swainiti</strong> (pronounced like <em>Sanity</em>) stands for <strong>Sw</strong> (Software), <strong>AI</strong> (Artificial Intelligence), and <strong>niti</strong> (ethics, morals, and integrity)—and also happens to combine <strong>Swain</strong> (the author's family name) with <strong>niti</strong>.</p>
       <p>Modern AI coding tools often require sending proprietary code to remote servers and paying recurring per-token fees. Swainiti was built to return software development to sanity: <strong>complete privacy, zero mandatory cost, and ethical local-first engineering</strong> powered by open-weight LLMs on your own hardware.</p>
       <div class="sw-etymology">
-        <span class="sw-pill">Swain — Creator's Name</span>
+        <span class="sw-pill">Sw — Software</span>
+        <span class="sw-pill">AI — Artificial Intelligence</span>
         <span class="sw-pill">niti — Ethics &amp; Integrity</span>
-        <span class="sw-pill">Local-First — Private &amp; Free</span>
       </div>
     </div>
     <div class="sw-wordmark-card">

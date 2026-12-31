@@ -6,12 +6,13 @@
 
 ## Why Swainiti?
 
-**Swainiti** (pronounced like *Sanity*) is born from two parts:
+**Swainiti** (pronounced like *Sanity*) brings together three ideas:
 
-- **Swain** — the creator's last name.
-- **niti** — a Sanskrit/Indian root meaning *ethics, morals, and integrity*.
+- **Sw** — **Software**
+- **AI** — **Artificial Intelligence**
+- **niti** — a Sanskrit/Indian root meaning *ethics, morals, and integrity*
 
-Put together, **Swain + niti** reflects a simple conviction: AI coding tools should be built with integrity toward the developer—respecting your **privacy**, your **wallet**, and your **code ownership**.
+It also happens to combine **Swain** (the creator's last name) with **niti**—reflecting a simple conviction: AI coding tools should be built with integrity toward the developer, respecting your **privacy**, your **wallet**, and your **code ownership**.
 
 ## The Goal: Private & Free Software Development
 

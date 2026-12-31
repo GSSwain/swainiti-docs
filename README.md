@@ -9,7 +9,7 @@ User documentation and product website for **Swainiti** (`Sw` + **AI** + `niti`)
 
 ## About Swainiti
 
-**Swainiti** (pronounced like *Sanity*) combines **Swain** (the author's last name) with **niti** (ethics, morals, and integrity). The goal of Swainiti is to keep software development tasks **completely private and free** using local open-weight LLMs via Ollama, with optional cloud escalation only when you choose.
+**Swainiti** (pronounced like *Sanity*) stands for **Sw** (Software), **AI** (Artificial Intelligence), and **niti** (ethics, morals, and integrity)—and also happens to combine **Swain** (the author's last name) with **niti**. The goal of Swainiti is to keep software development tasks **completely private and free** using local open-weight LLMs via Ollama, with optional cloud escalation only when you choose.
 
 ## Local Development
 
