@@ -1,5 +1,9 @@
 # About & Motivation
 
+::: warning Active Alpha Stage
+**Swainiti is currently in active ALPHA development.** Expect breaking changes, evolving CLI flags, and unfinished features while the project transitions from MACA to Swainiti.
+:::
+
 ## Why Swainiti?
 
 **Swainiti** (pronounced like *Sanity*) is born from two parts:

@@ -4,7 +4,7 @@ layout: home
 hero:
   name: "Swainiti"
   text: "Private, Free & Local-First AI Coding Assistant"
-  tagline: "Keep your source code on your machine. Swainiti orchestrates planning, coding, QA verification, and code review using local LLMs—with optional cloud escalation only when you choose."
+  tagline: "Active Alpha — Keep your source code on your machine. Swainiti orchestrates planning, coding, QA verification, and code review using local LLMs, with optional cloud escalation only when you choose."
   image:
     light: /logo-light.svg
     dark: /logo-dark.svg

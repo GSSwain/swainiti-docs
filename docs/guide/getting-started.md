@@ -1,5 +1,9 @@
 # Getting Started
 
+::: warning Active Alpha Stage
+**Swainiti is in active ALPHA development.** Expect breaking changes and evolving features.
+:::
+
 Get Swainiti running locally on **Linux**, **macOS**, or **Windows** in a few minutes—100% private and free with local LLMs.
 
 ::: tip Note on Naming (MACA → Swainiti)
