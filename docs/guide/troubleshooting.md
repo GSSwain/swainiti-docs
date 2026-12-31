@@ -22,7 +22,7 @@ From the root of your cloned `swainiti` repository, run the local LLM setup scri
 :::
 
 ### Local inference times out on slower hardware
-Increase the Ollama timeout environment variables (and optionally disable adaptive thinking for faster responses):
+Increase the Ollama timeout environment variables (or disable adaptive thinking — see [Local LLMs](/guide/local-models#adaptive-thinking-timeouts)):
 
 ::: code-group
 
