@@ -7,7 +7,7 @@
 Get Swainiti running locally on **Linux**, **macOS**, or **Windows** in a few minutes—100% private and free with local LLMs.
 
 ::: tip Note on Naming (MACA → Swainiti)
-The repository (`GSSwain/multi-agent-coding-assistant`) is in the process of being renamed to **Swainiti**. Current CLI commands use `uv run maca`, and configuration lives under `~/.maca/`.
+The repository (`GSSwain/swainiti`, formerly `multi-agent-coding-assistant`) has been renamed to **Swainiti**. Current CLI commands still use `uv run maca`, and configuration lives under `~/.maca/`.
 :::
 
 ## Prerequisites
@@ -39,8 +39,8 @@ powershell -ExecutionPolicy ByPass -c "irm https://astral.sh/uv/install.ps1 | ie
 ## 2. Clone & Install Swainiti
 
 ```sh
-git clone https://github.com/GSSwain/multi-agent-coding-assistant.git
-cd multi-agent-coding-assistant
+git clone https://github.com/GSSwain/swainiti.git
+cd swainiti
 ```
 
 Run the platform install script to provision `.venv`, install `pre-commit`, and auto-configure Ollama + Gemma 4 based on your system RAM:

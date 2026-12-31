@@ -5,7 +5,7 @@
 User documentation and product website for **Swainiti** (`Sw` + **AI** + `niti`), a private, free, local-first AI coding assistant powered by local LLMs.
 
 - **Live Site:** [https://gsswain.com/swainiti-docs/](https://gsswain.com/swainiti-docs/)
-- **Source Repository:** [GSSwain/multi-agent-coding-assistant](https://github.com/GSSwain/multi-agent-coding-assistant)
+- **Source Repository:** [GSSwain/swainiti](https://github.com/GSSwain/swainiti)
 
 ## About Swainiti
 

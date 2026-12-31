@@ -18,7 +18,7 @@ hero:
       link: /about
     - theme: alt
       text: View on GitHub
-      link: https://github.com/GSSwain/multi-agent-coding-assistant
+      link: https://github.com/GSSwain/swainiti
 
 features:
   - icon: 🔒
@@ -70,13 +70,16 @@ features:
       <span class="sw-dot" style="background:#22c55e"></span>
       <span>Terminal — Local-first setup (Linux / macOS / Windows)</span>
     </div>
-    <pre><code># 1. Install dependencies &amp; auto-configure local Ollama + Gemma 4 for your RAM
+    <pre><code># 1. Clone the repository
+git clone https://github.com/GSSwain/swainiti.git
+cd swainiti
+# 2. Install dependencies &amp; auto-configure local Ollama + Gemma 4 for your RAM
 ./local/scripts/install.sh
-# 2. Start the interactive REPL (100% local &amp; private)
+# 3. Start the interactive REPL (100% local &amp; private)
 uv run maca
-# 3. Or run a single task directly
+# 4. Or run a single task directly
 uv run maca --model local "add unit tests for the auth module"
-# 4. Resume any previous session
+# 5. Resume any previous session
 uv run maca continue</code></pre>
   </div>
 </div>

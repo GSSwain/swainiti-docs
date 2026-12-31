@@ -24,7 +24,7 @@ Most AI coding assistants default to sending your entire repository context to c
 
 ## From MACA to Swainiti
 
-Swainiti began as **MACA (Multi-Agent Coding Assistant)** at [GSSwain/multi-agent-coding-assistant](https://github.com/GSSwain/multi-agent-coding-assistant). As the project matured from an experiment into a full local-first coding assistant, it is being renamed to **Swainiti** (`Sw` + **AI** + `niti`) to reflect its mission and identity.
+Swainiti began as **MACA (Multi-Agent Coding Assistant)** and is now hosted at [GSSwain/swainiti](https://github.com/GSSwain/swainiti). As the project matured from an experiment into a full local-first coding assistant, it was renamed to **Swainiti** (`Sw` + **AI** + `niti`) to reflect its mission and identity.
 
 ::: info CLI Command Note
 During the transition from MACA to Swainiti, the CLI binary and environment variables in the codebase still use `maca` (e.g., `uv run maca`, `~/.maca/`, `MACA_*`). These documentation pages note both where helpful so everything works out of the box today.

@@ -21,4 +21,4 @@ Every task stores its inspectable artifacts under `.maca/<task>/`:
 - `research_trace.json` — official documentation lookups & cutoff checks
 - `staging/` — pre-promotion workspace snapshot
 
-For contributor-level C4 diagrams and internal invariants, see [docs/architecture.md](https://github.com/GSSwain/multi-agent-coding-assistant/blob/main/docs/architecture.md) in the main repository.
+For contributor-level C4 diagrams and internal invariants, see [docs/architecture.md](https://github.com/GSSwain/swainiti/blob/main/docs/architecture.md) in the main repository.

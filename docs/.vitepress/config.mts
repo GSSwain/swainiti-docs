@@ -59,7 +59,7 @@ export default defineConfig({
     },
 
     socialLinks: [
-      { icon: 'github', link: 'https://github.com/GSSwain/multi-agent-coding-assistant' },
+      { icon: 'github', link: 'https://github.com/GSSwain/swainiti' },
     ],
 
     editLink: {

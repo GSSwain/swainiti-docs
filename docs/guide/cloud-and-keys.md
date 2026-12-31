@@ -29,7 +29,7 @@ $env:GEMINI_API_KEY="your-gemini-api-key"
 $env:CLAUDE_API_KEY="your-claude-api-key"
 ```
 
-For OS keyring / Credential Manager / Keychain setup, see [docs/keys_setup.md](https://github.com/GSSwain/multi-agent-coding-assistant/blob/main/docs/keys_setup.md) in the main repository.
+For OS keyring / Credential Manager / Keychain setup, see [docs/keys_setup.md](https://github.com/GSSwain/swainiti/blob/main/docs/keys_setup.md) in the main repository.
 
 ## Optional Runtime & Context Overrides
 
